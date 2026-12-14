@@ -91,4 +91,4 @@ INTERVIEW.md        面试追问清单与回答骨架
 
 仍需本人确认的只剩两类：① 哪些具体步骤由 AI 参与、参与程度（用于另一个 repo 的判断日志）；② 是否要把资料库文档与博客文章的成稿先后关系补清楚。除此以外的 `[待补]` 已用站点真实材料回填。
 
-相关项目：[ai-workflow-casebook](../ai-workflow-casebook/) —— 四个案例中有三个来自站点上的已发表内容。
+相关项目：[ai-workflow-casebook](https://github.com/smallnew498/ai-workflow-casebook) —— 四个案例中有三个来自站点上的已发表内容。
