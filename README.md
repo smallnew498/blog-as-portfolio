@@ -89,6 +89,6 @@ INTERVIEW.md        面试追问清单与回答骨架
 
 目前 4 篇，**不承诺更新节奏**，这是定位的一部分而非进度落后。内容跨度从建站实践到二语习得、社会学理论、大模型知识体系，选择器是「有没有自己的角度」，不是「是不是同一个领域」。
 
-仍需本人确认的只剩两类：① 逐字的 AI 初稿 / 人改版样本与具体锚点（**通用流程已由本人自述补上**：立意与想法由本人提出、AI 参与查阅与润色、逐字检查发现不懂或不合适的字句后与 AI 互动补齐知识、再按本人思路改回，原文与七字段整理见 [JUDGMENT-LOG.md](https://github.com/smallnew498/ai-workflow-casebook/blob/main/JUDGMENT-LOG.md)）；② 是否要把资料库文档与博客文章的成稿先后关系补清楚。除此以外的 `[待补]` 已用站点真实材料回填。
+仍需本人确认的只剩一类：**是否要把资料库文档与博客文章的成稿先后关系补清楚**。原先那项「逐字样本与具体锚点」已在配套 repo 补齐——[样本 01](https://github.com/smallnew498/ai-workflow-casebook/blob/main/samples/01-diff-notes.md) 两版原文 + 12 处逐字改动、[样本 03](https://github.com/smallnew498/ai-workflow-casebook/blob/main/samples/03-term-anchor.md) 从历史会话提取 14 处术语追问并扣上 2026-12-11《意象直构》写作当天的锚点（文章名 / 日期 / 术语 / 3 轮互动）；通用流程自述与七字段整理见 [JUDGMENT-LOG.md](https://github.com/smallnew498/ai-workflow-casebook/blob/main/JUDGMENT-LOG.md)。样本 03 只扣上这一篇，另外三篇没有同等粒度的当天疑问链，不冒充。除此以外的 `[待补]` 已用站点真实材料回填。
 
 相关项目：[ai-workflow-casebook](https://github.com/smallnew498/ai-workflow-casebook) —— 四个案例中有三个来自站点上的已发表内容。
